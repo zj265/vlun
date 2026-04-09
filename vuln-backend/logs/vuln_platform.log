@@ -1,0 +1,462 @@
+2025-12-17 15:22:22 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 15:22:22 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 15:22:22 - apscheduler.scheduler - INFO - base.py:1090 - Added job "collect_nvd_data" to job store "default"
+2025-12-17 15:22:22 - apscheduler.scheduler - INFO - base.py:1090 - Added job "clean_vulnerability_data" to job store "default"
+2025-12-17 15:22:22 - apscheduler.scheduler - INFO - base.py:214 - Scheduler started
+2025-12-17 15:22:22 - __main__ - INFO - app.py:105 - 定时任务已启动
+2025-12-17 16:00:15 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 16:00:15 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 16:00:15 - apscheduler.scheduler - INFO - base.py:1090 - Added job "collect_nvd_data" to job store "default"
+2025-12-17 16:00:15 - apscheduler.scheduler - INFO - base.py:1090 - Added job "clean_vulnerability_data" to job store "default"
+2025-12-17 16:00:15 - apscheduler.scheduler - INFO - base.py:214 - Scheduler started
+2025-12-17 16:00:15 - __main__ - INFO - app.py:105 - 定时任务已启动
+2025-12-17 16:22:24 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 16:22:24 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 16:22:24 - apscheduler.scheduler - INFO - base.py:1090 - Added job "collect_nvd_data" to job store "default"
+2025-12-17 16:22:24 - apscheduler.scheduler - INFO - base.py:1090 - Added job "clean_vulnerability_data" to job store "default"
+2025-12-17 16:22:24 - apscheduler.scheduler - INFO - base.py:214 - Scheduler started
+2025-12-17 16:22:24 - __main__ - INFO - app.py:105 - 定时任务已启动
+2025-12-17 16:27:23 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 16:27:23 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 16:27:23 - apscheduler.scheduler - INFO - base.py:1090 - Added job "collect_nvd_data" to job store "default"
+2025-12-17 16:27:23 - apscheduler.scheduler - INFO - base.py:1090 - Added job "clean_vulnerability_data" to job store "default"
+2025-12-17 16:27:23 - apscheduler.scheduler - INFO - base.py:214 - Scheduler started
+2025-12-17 16:27:23 - __main__ - INFO - app.py:105 - 定时任务已启动
+2025-12-17 16:27:23 - utils.db_utils - INFO - db_utils.py:24 - 数据库表初始化完成
+2025-12-17 16:27:23 - __main__ - INFO - app.py:111 - 漏洞跟踪管理平台后端启动成功
+2025-12-17 16:27:24 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 16:27:24 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-17 16:27:24 - apscheduler.scheduler - INFO - base.py:1090 - Added job "collect_nvd_data" to job store "default"
+2025-12-17 16:27:24 - apscheduler.scheduler - INFO - base.py:1090 - Added job "clean_vulnerability_data" to job store "default"
+2025-12-17 16:27:24 - apscheduler.scheduler - INFO - base.py:214 - Scheduler started
+2025-12-17 16:27:24 - __main__ - INFO - app.py:105 - 定时任务已启动
+2025-12-17 16:27:24 - utils.db_utils - INFO - db_utils.py:24 - 数据库表初始化完成
+2025-12-17 16:27:24 - __main__ - INFO - app.py:111 - 漏洞跟踪管理平台后端启动成功
+2025-12-17 16:27:24 - werkzeug - WARNING - _internal.py:97 -  * Debugger is active!
+2025-12-17 16:57:23 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 17:27:23 CST)" (scheduled at 2025-12-17 16:57:23.365168+08:00)
+2025-12-17 16:57:24 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 17:27:24 CST)" (scheduled at 2025-12-17 16:57:24.679192+08:00)
+2025-12-17 16:57:27 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-17 16:57:27 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 17:27:23 CST)" executed successfully
+2025-12-17 16:57:29 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-17 16:57:29 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 17:27:24 CST)" executed successfully
+2025-12-17 17:27:23 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 17:57:23 CST)" (scheduled at 2025-12-17 17:27:23.365168+08:00)
+2025-12-17 17:27:24 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 17:57:24 CST)" (scheduled at 2025-12-17 17:27:24.679192+08:00)
+2025-12-17 17:27:28 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-17 17:27:28 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 17:57:23 CST)" executed successfully
+2025-12-17 17:27:29 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-17 17:27:29 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 17:57:24 CST)" executed successfully
+2025-12-17 17:57:23 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 18:27:23 CST)" (scheduled at 2025-12-17 17:57:23.365168+08:00)
+2025-12-17 17:57:24 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 18:27:24 CST)" (scheduled at 2025-12-17 17:57:24.679192+08:00)
+2025-12-17 17:57:27 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-17 17:57:27 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 18:27:23 CST)" executed successfully
+2025-12-17 17:57:28 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-17 17:57:28 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 18:27:24 CST)" executed successfully
+2025-12-17 18:27:23 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 18:57:23 CST)" (scheduled at 2025-12-17 18:27:23.365168+08:00)
+2025-12-17 18:27:24 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 18:57:24 CST)" (scheduled at 2025-12-17 18:27:24.679192+08:00)
+2025-12-17 18:27:27 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-17 18:27:27 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 18:57:23 CST)" executed successfully
+2025-12-17 18:27:28 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-17 18:27:28 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-17 18:57:24 CST)" executed successfully
+2025-12-18 08:41:36 - apscheduler.executors.default - WARNING - base.py:126 - Run time of job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 08:57:23 CST)" was missed by 0:14:13.474562
+2025-12-18 08:41:36 - apscheduler.executors.default - WARNING - base.py:126 - Run time of job "clean_vulnerability_data (trigger: cron[hour='1'], next run at: 2025-12-19 01:00:00 CST)" was missed by 7:41:36.839730
+2025-12-18 08:41:38 - apscheduler.executors.default - WARNING - base.py:126 - Run time of job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 08:57:24 CST)" was missed by 0:14:13.472421
+2025-12-18 08:41:38 - apscheduler.executors.default - WARNING - base.py:126 - Run time of job "clean_vulnerability_data (trigger: cron[hour='1'], next run at: 2025-12-19 01:00:00 CST)" was missed by 7:41:38.151613
+2025-12-18 08:57:23 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 09:27:23 CST)" (scheduled at 2025-12-18 08:57:23.365168+08:00)
+2025-12-18 08:57:23 - services.data_collect - ERROR - data_collect.py:34 - NVD API请求失败: HTTPSConnectionPool(host='services.nvd.nist.gov', port=443): Max retries exceeded with url: /rest/json/cves/2.0?pubStartDate=2025-12-17T08%3A57%3A23Z&pubEndDate=2025-12-18T08%3A57%3A23Z&resultsPerPage=100&startIndex=0 (Caused by NameResolutionError("HTTPSConnection(host='services.nvd.nist.gov', port=443): Failed to resolve 'services.nvd.nist.gov' ([Errno 11001] getaddrinfo failed)"))
+2025-12-18 08:57:23 - services.data_collect - INFO - data_collect.py:104 - NVD数据采集完成，新增漏洞 0 条，时间范围: 2025-12-17T08:57:23Z 至 2025-12-18T08:57:23Z
+2025-12-18 08:57:23 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 09:27:23 CST)" executed successfully
+2025-12-18 08:57:24 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 09:27:24 CST)" (scheduled at 2025-12-18 08:57:24.679192+08:00)
+2025-12-18 08:57:24 - services.data_collect - ERROR - data_collect.py:34 - NVD API请求失败: HTTPSConnectionPool(host='services.nvd.nist.gov', port=443): Max retries exceeded with url: /rest/json/cves/2.0?pubStartDate=2025-12-17T08%3A57%3A24Z&pubEndDate=2025-12-18T08%3A57%3A24Z&resultsPerPage=100&startIndex=0 (Caused by NameResolutionError("HTTPSConnection(host='services.nvd.nist.gov', port=443): Failed to resolve 'services.nvd.nist.gov' ([Errno 11001] getaddrinfo failed)"))
+2025-12-18 08:57:24 - services.data_collect - INFO - data_collect.py:104 - NVD数据采集完成，新增漏洞 0 条，时间范围: 2025-12-17T08:57:24Z 至 2025-12-18T08:57:24Z
+2025-12-18 08:57:24 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 09:27:24 CST)" executed successfully
+2025-12-18 09:27:24 - apscheduler.executors.default - WARNING - base.py:126 - Run time of job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 09:57:23 CST)" was missed by 0:00:01.567819
+2025-12-18 09:27:26 - apscheduler.executors.default - WARNING - base.py:126 - Run time of job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 09:57:24 CST)" was missed by 0:00:01.570559
+2025-12-18 09:57:23 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 10:27:23 CST)" (scheduled at 2025-12-18 09:57:23.365168+08:00)
+2025-12-18 09:57:24 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 10:27:24 CST)" (scheduled at 2025-12-18 09:57:24.679192+08:00)
+2025-12-18 09:57:27 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-18 09:57:27 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 10:27:23 CST)" executed successfully
+2025-12-18 09:57:28 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-18 09:57:28 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 10:27:24 CST)" executed successfully
+2025-12-18 10:25:05 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-18 10:25:05 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-18 10:25:05 - apscheduler.scheduler - INFO - base.py:1090 - Added job "collect_nvd_data" to job store "default"
+2025-12-18 10:25:05 - apscheduler.scheduler - INFO - base.py:1090 - Added job "clean_vulnerability_data" to job store "default"
+2025-12-18 10:25:05 - apscheduler.scheduler - INFO - base.py:214 - Scheduler started
+2025-12-18 10:25:05 - __main__ - INFO - app.py:105 - 定时任务已启动
+2025-12-18 10:25:05 - utils.db_utils - INFO - db_utils.py:24 - 数据库表初始化完成
+2025-12-18 10:25:05 - __main__ - INFO - app.py:111 - 漏洞跟踪管理平台后端启动成功
+2025-12-18 10:25:06 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-18 10:25:06 - apscheduler.scheduler - INFO - base.py:507 - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-12-18 10:25:06 - apscheduler.scheduler - INFO - base.py:1090 - Added job "collect_nvd_data" to job store "default"
+2025-12-18 10:25:06 - apscheduler.scheduler - INFO - base.py:1090 - Added job "clean_vulnerability_data" to job store "default"
+2025-12-18 10:25:06 - apscheduler.scheduler - INFO - base.py:214 - Scheduler started
+2025-12-18 10:25:06 - __main__ - INFO - app.py:105 - 定时任务已启动
+2025-12-18 10:25:06 - utils.db_utils - INFO - db_utils.py:24 - 数据库表初始化完成
+2025-12-18 10:25:06 - __main__ - INFO - app.py:111 - 漏洞跟踪管理平台后端启动成功
+2025-12-18 10:25:06 - werkzeug - WARNING - _internal.py:97 -  * Debugger is active!
+2025-12-18 10:55:05 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 11:25:05 CST)" (scheduled at 2025-12-18 10:55:05.920858+08:00)
+2025-12-18 10:55:06 - apscheduler.executors.default - INFO - base.py:129 - Running job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 11:25:06 CST)" (scheduled at 2025-12-18 10:55:06.920754+08:00)
+2025-12-18 10:55:10 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-18 10:55:10 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 11:25:05 CST)" executed successfully
+2025-12-18 10:55:10 - services.data_collect - ERROR - data_collect.py:108 - NVD数据采集异常: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+Traceback (most recent call last):
+  File "D:\wendang\毕业设计\vuln\vuln-backend\services\data_collect.py", line 42, in collect_nvd_data
+    with db_session() as session:
+  File "D:\anaconda\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\wendang\毕业设计\vuln\vuln-backend\utils\db_utils.py", line 18, in db_session
+    db.session.close()
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 524, in close
+    return self._proxied.close()
+           ^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\orm\scoping.py", line 195, in _proxied
+    return self.registry()
+           ^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\sqlalchemy\util\_collections.py", line 634, in __call__
+    key = self.scopefunc()
+          ^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\flask_sqlalchemy\session.py", line 111, in _app_ctx_id
+    return id(app_ctx._get_current_object())  # type: ignore[attr-defined]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wendang\毕业设计\vuln\vuln-backend\vuln_env\Lib\site-packages\werkzeug\local.py", line 519, in _get_current_object
+    raise RuntimeError(unbound_message) from None
+RuntimeError: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-12-18 10:55:10 - apscheduler.executors.default - INFO - base.py:156 - Job "collect_nvd_data (trigger: interval[0:30:00], next run at: 2025-12-18 11:25:06 CST)" executed successfully
